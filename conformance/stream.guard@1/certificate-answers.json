@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/lemonfiber/door@sha256:b33e2ba6c7457612fa56b5de00a69d2b3e59f8b18a72c39ee7abc15ff1a10131",
+  "recorded_from": "ghcr.io/lemonfiber/door@sha256:24ba896738edb3a002216e225b6e63b46cf422023e52bfb14c22dfb02bee5d7b",
   "note": "The certificate the door serves, the throwaway one the recorder wrote into its configuration and made for this run alone, so its fingerprint is redacted.",
   "request": {"method": "POST", "path": "/lemonfiber/stream.guard/v1/certificate", "accept": "application/json"},
   "response": {
